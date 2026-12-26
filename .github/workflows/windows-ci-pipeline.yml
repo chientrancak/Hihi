@@ -1,4 +1,4 @@
-name: Windows Platform CI Pipeline
+name: Test
 
 on:
   workflow_dispatch:
